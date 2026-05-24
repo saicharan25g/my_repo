@@ -1,0 +1,26 @@
+﻿tore_id,store_name,product_id,product_name,quantity,price
+1,Hyderabad Central,101,Laptop,5,75000
+1,Hyderabad Central,102,Mouse,20,500
+1,Hyderabad Central,103,Keyboard,15,1500
+1,Hyderabad Central,104,Monitor,8,12000
+1,Hyderabad Central,105,Headphones,12,2500
+2,Bangalore Mall,101,Laptop,4,74000
+2,Bangalore Mall,102,Mouse,25,550
+2,Bangalore Mall,103,Keyboard,10,1400
+2,Bangalore Mall,104,Monitor,6,11800
+2,Bangalore Mall,105,Headphones,14,2600
+3,Chennai Plaza,101,Laptop,3,76000
+3,Chennai Plaza,102,Mouse,18,520
+3,Chennai Plaza,103,Keyboard,12,1550
+3,Chennai Plaza,104,Monitor,7,11900
+3,Chennai Plaza,105,Headphones,10,2550
+4,Mumbai Center,101,Laptop,6,77000
+4,Mumbai Center,102,Mouse,30,530
+4,Mumbai Center,103,Keyboard,18,1600
+4,Mumbai Center,104,Monitor,9,12100
+4,Mumbai Center,105,Headphones,16,2700
+5,Delhi Hub,101,Laptop,7,78000
+5,Delhi Hub,102,Mouse,22,510
+5,Delhi Hub,103,Keyboard,14,1580
+5,Delhi Hub,104,Monitor,10,12200
+5,Delhi Hub,105,Headphones,13,2650
