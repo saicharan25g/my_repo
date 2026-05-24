@@ -1,1 +1,1 @@
-select * from table ucd.test
+select * from table ucd.test where test!="true";
